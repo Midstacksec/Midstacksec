@@ -12,9 +12,7 @@
 </a>
 
 <br/><br/>
-
-<img src="./Cavaleira%20Ruiva%20Entre%20Rosas.gif" width="85%" alt="The Crimson Knight"/>
-
+<img src="./Cavaleira%20Ruiva%20Entre%20Rosas.gif" width="65%" alt="The Crimson Knight"/>
 <br/>
 
 *Among the roses, even a warrior finds peace.*
