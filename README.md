@@ -1,9 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:100B0D,50:421C28,100:78563A&text=Fernanda%20Duarte&fontSize=45&fontColor=E8D3B3&fontAlignY=38&desc=Computer%20Science%20%7C%20Software%20Development&descAlignY=60&descSize=15&descColor=D9BFA0" alt="Fernanda Duarte"/>
-
-### ⚔ Between logic, chaos and curiosity. ⚔
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:100B0D,50:421C28,100:78563A&text=Fernanda%20Duarte&fontSize=45&fontColor=E8D3B3&fontAlignY=38&desc=Computer%20Science%20%7C%20Software%20Development&descAlignY=60&descSize=15&descColor=D9BFA0" alt="Fernanda Duarte"/>
 
 <a href="https://www.linkedin.com/in/fernanda-amorim-duarte-8883903a7/">
   <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="38" alt="LinkedIn"/>
@@ -15,17 +13,17 @@
 
 <br/><br/>
 
-<img src="./knight.gif" width="85%" alt="A female knight resting among crimson roses"/>
+<img src="./knight.gif" width="100%" alt="The Crimson Knight"/>
 
 <br/>
 
 *Among the roses, even a warrior finds peace.*
 
-🥀 ─────────────── ⚔ ─────────────── 🥀
+༺ ─────────── 🥀 ─────────── ༻
 
 </div>
 
-## Ⅰ. The chronicles
+## ⚔ Ⅰ — Behind the code
 
 I'm an IT professional with over three years of experience in IT infrastructure, systems analysis, and business applications, with a Bachelor's degree in Computer Science nearing completion at UNISUL.
 
@@ -33,27 +31,27 @@ I also have practical experience in web and mobile development, working with Jav
 
 My interests include software engineering, application development, systems architecture, information security, and OSINT.
 
-## Ⅱ. Character profile
+## ⚔ Ⅱ — Character profile
 
 ```text
-╔═══════════ CHARACTER PROFILE ═══════════╗
+╔══════════ THE CRIMSON KNIGHT ══════════╗
 
-  Name        : Fernanda Duarte
-  Class       : Software Developer
-  Origin      : Brazil
-  Guild       : Computer Science
-  Speciality  : Web & Mobile Development
-  Background  : IT Infrastructure
-  Alignment   : Chaotic Curious
-  Soundtrack  : The Cure & Metal
-  Literature  : Gothic & Horror
-  Companion   : Coffee
-  Quest       : Never stop learning
+  NAME        Fernanda Duarte
+  CLASS       Software Developer
+  ORIGIN      Brazil
+  GUILD       Computer Science
+  SPECIALTY   Web & Mobile Development
+  BACKGROUND  IT Infrastructure
+  ALIGNMENT   Chaotic Curious
+  SOUNDTRACK  The Cure & Metal
+  LITERATURE  Gothic & Horror
+  COMPANION   Coffee
+  QUEST       Never stop learning
 
-╚════════════════════════════════════════╝
+╚═══════════════════════════════════════╝
 ```
 
-## Ⅲ. The arsenal
+## ⚔ Ⅲ — Digital arsenal
 
 <div align="center">
 
@@ -65,31 +63,41 @@ My interests include software engineering, application development, systems arch
 
 **Web & Mobile**
 
-<img src="https://skillicons.dev/icons?i=html,css,tailwind&theme=dark" alt="Web technologies"/>
+<img src="https://skillicons.dev/icons?i=html,css,tailwind&theme=dark" alt="Web development"/>
 
 `React Native` · `REST APIs` · `Responsive Design`
 
 <br/><br/>
 
-**Infrastructure & Tools**
+**Databases, Infrastructure & Tools**
 
-<img src="https://skillicons.dev/icons?i=postgres,linux,windows,docker,git,github,vercel,vscode&theme=dark" alt="Infrastructure and tools"/>
+<img src="https://skillicons.dev/icons?i=postgres,linux,windows,docker,git,github,vercel,vscode&theme=dark&perline=8" alt="Infrastructure and tools"/>
 
 `SQL` · `Networking` · `Information Security` · `OSINT`
 
+<br/>
+
+༺ ─────────── ⚔ ─────────── ༻
+
 </div>
 
-## Ⅳ. Completed quests
+## ⚔ Ⅳ — Project archive
 
-| Quest | Description |
-| :--- | :--- |
+| Project | Description |
+|:---|:---|
 | [HexaShield SOC Dashboard](https://github.com/Midstacksec/HexaShield-SOC-Dashboard) | Security operations monitoring and visualization. |
 | [OSINT AI Investigator](https://github.com/Midstacksec/Osint-AI-Investigator) | Open-source intelligence and artificial intelligence. |
 | [DevFlow](https://github.com/Midstacksec/Devflow-gerenciador-de-tarefas-estilo-Kanban-com-tres-colunas) | Kanban-style task management application. |
 | [Star Wars API Explorer](https://github.com/Midstacksec/ApiStarWarsExplorer) | Web application for exploring API data. |
 | [Personal Portfolio](https://github.com/Midstacksec/Portf-lio-Fernanda-Duarte) | Personal portfolio built with Next.js and TypeScript. |
 
-## Ⅴ. The academy
+<div align="center">
+
+[Explore the project archive →](https://github.com/Midstacksec?tab=repositories)
+
+</div>
+
+## ⚔ Ⅴ — The academy
 
 **Bachelor's degree in Computer Science — UNISUL**
 
@@ -97,7 +105,7 @@ Nearing completion.
 
 Additional studies in React, TypeScript, Information Security, ISO 27002, Systems Architecture, REST APIs, OSINT, and Artificial Intelligence.
 
-## Ⅵ. Beyond the battlefield
+## ⚔ Ⅵ — Beyond the battlefield
 
 <div align="center">
 
@@ -113,7 +121,11 @@ Japanese culture · Anime · Dark aesthetics
 
 **Made of code, roses and dark melodies.**
 
-🥀 ─────────────── ⚔ ─────────────── 🥀
+༺ ─────────── 🥀 ─────────── ༻
+
+*Between logic, chaos and curiosity.*
+
+<br/>
 
 <a href="https://www.linkedin.com/in/fernanda-amorim-duarte-8883903a7/">
   <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="38" alt="LinkedIn"/>
@@ -122,6 +134,8 @@ Japanese culture · Anime · Dark aesthetics
 <br/>
 
 [Let's connect](https://www.linkedin.com/in/fernanda-amorim-duarte-8883903a7/)
+
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=Midstacksec&style=flat-square&color=78563A&label=TRAVELERS" alt="Profile views"/>
 
