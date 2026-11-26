@@ -6,10 +6,11 @@
 ### ✦ Between logic, chaos and curiosity. ✦
 
 <a href="https://www.linkedin.com/in/fernanda-amorim-duarte-8883903a7/">
-  <img src="https://img.shields.io/badge/LinkedIn-26112F?style=for-the-badge&logo=linkedin&logoColor=EADCF8" alt="LinkedIn"/>
+  <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="42" alt="LinkedIn"/>
 </a>
+&nbsp;&nbsp;
 <a href="https://github.com/Midstacksec">
-  <img src="https://img.shields.io/badge/GitHub-26112F?style=for-the-badge&logo=github&logoColor=EADCF8" alt="GitHub"/>
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="42" alt="GitHub"/>
 </a>
 
 <br/>
@@ -24,7 +25,7 @@ I'm an IT professional with over three years of experience in IT infrastructure,
 
 I also have practical experience in web and mobile development, working with JavaScript, TypeScript, React, React Native, SQL, REST APIs, and Git.
 
-My interests include software engineering, systems architecture, information security, and OSINT.
+My interests include software engineering, application development, systems architecture, information security, and OSINT.
 
 ```bash
 fernanda@midstacksec:~$ whoami
@@ -50,13 +51,17 @@ fernanda@midstacksec:~$ _
 
 **Languages & Development**
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python&theme=dark&perline=6" alt="Development technologies"/>
+<img src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,nodejs&theme=dark&perline=6" alt="Development technologies"/>
+
+<br/>
 
 **Web & Mobile**
 
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,react&theme=dark&perline=6" alt="Web technologies"/>
+<img src="https://skillicons.dev/icons?i=html,css,tailwind&theme=dark&perline=6" alt="Web technologies"/>
 
 `React Native` · `REST APIs` · `Responsive Design`
+
+<br/>
 
 **Databases, Infrastructure & Tools**
 
@@ -76,12 +81,24 @@ fernanda@midstacksec:~$ _
 | [Star Wars API Explorer](https://github.com/Midstacksec/ApiStarWarsExplorer) | Web application for exploring API data. |
 | [Personal Portfolio](https://github.com/Midstacksec/Portf-lio-Fernanda-Duarte) | Personal portfolio built with Next.js and TypeScript. |
 
+<div align="center">
+
+[Explore all public repositories →](https://github.com/Midstacksec?tab=repositories)
+
+</div>
+
 ## ☾ 04. Academic background
 
-**Computer Science — UNISUL**  
-Bachelor's degree nearing completion.
+**Bachelor's degree in Computer Science — UNISUL**  
+Nearing completion.
 
-Additional studies in React, TypeScript, Information Security, ISO 27002, Systems Architecture, APIs, OSINT, and Artificial Intelligence.
+Additional studies in:
+
+- React & TypeScript
+- Information Security & ISO 27002
+- Systems Architecture & REST APIs
+- Open-Source Intelligence (OSINT)
+- Artificial Intelligence
 
 ## ☾ 05. Beyond the terminal
 
@@ -99,21 +116,19 @@ Japanese culture · Anime · Geek culture
 
 **Made of code, coffee and dark melodies.**
 
-✦
+☾ ─────────────── ✦ ─────────────── ☽
 
 </div>
-
----
 
 <div align="center">
 
 *Curiosity is my favorite kind of chaos.*
 
 <a href="https://www.linkedin.com/in/fernanda-amorim-duarte-8883903a7/">
-  <img src="https://img.shields.io/badge/Let's_Connect-480F2D?style=for-the-badge&logo=linkedin&logoColor=EADCF8" alt="Connect on LinkedIn"/>
+  <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="42" alt="LinkedIn"/>
 </a>
 
-<br/>
+[Let's connect](https://www.linkedin.com/in/fernanda-amorim-duarte-8883903a7/)
 
 <img src="https://komarev.com/ghpvc/?username=Midstacksec&style=flat-square&color=480F2D&label=PROFILE+VIEWS" alt="Profile views"/>
 
