@@ -13,7 +13,7 @@
 
 <br/><br/>
 
-<img src="./knight.gif" width="100%" alt="The Crimson Knight"/>
+<img src="./Cavaleira%20Ruiva%20Entre%20Rosas.gif" width="85%" alt="The Crimson Knight"/>
 
 <br/>
 
