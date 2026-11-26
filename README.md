@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:100B0D,50:421C28,100:78563A&text=Fernanda%20Duarte&fontSize=45&fontColor=E8D3B3&fontAlignY=38&desc=Computer%20Science%20%7C%20Software%20Development&descAlignY=60&descSize=15&descColor=D9BFA0" alt="Fernanda Duarte"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:10070B,50:350D16,100:59151E&text=Fernanda%20Duarte&fontSize=45&fontColor=E8D3B3&fontAlignY=38&desc=Computer%20Science%20%7C%20Software%20Development&descAlignY=60&descSize=15&descColor=D9BFA0" alt="Fernanda Duarte"/>
 
 <a href="https://www.linkedin.com/in/fernanda-amorim-duarte-8883903a7/">
   <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="38" alt="LinkedIn"/>
@@ -19,7 +19,7 @@
 
 *Among the roses, even a warrior finds peace.*
 
-༺ ─────────── 🥀 ─────────── ༻
+༺ ───────────── 🥀 ───────────── ༻
 
 </div>
 
@@ -41,7 +41,7 @@ My interests include software engineering, application development, systems arch
   ORIGIN      Brazil
   GUILD       Computer Science
   SPECIALTY   Web & Mobile Development
-  BACKGROUND  IT Infrastructure
+  BACKGROUND  IT Infrastructure & Systems
   ALIGNMENT   Chaotic Curious
   SOUNDTRACK  The Cure & Metal
   LITERATURE  Gothic & Horror
@@ -51,13 +51,19 @@ My interests include software engineering, application development, systems arch
 ╚═══════════════════════════════════════╝
 ```
 
+<div align="center">
+
+༺ ───────────── 🥀 ───────────── ༻
+
+</div>
+
 ## ⚔ Ⅲ — Digital arsenal
 
 <div align="center">
 
 **Languages & Development**
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,nodejs&theme=dark" alt="Development technologies"/>
+<img src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,nodejs&theme=dark&perline=6" alt="Development technologies"/>
 
 <br/><br/>
 
@@ -75,9 +81,9 @@ My interests include software engineering, application development, systems arch
 
 `SQL` · `Networking` · `Information Security` · `OSINT`
 
-<br/>
+<br/><br/>
 
-༺ ─────────── ⚔ ─────────── ༻
+༺ ───────────── 🥀 ───────────── ༻
 
 </div>
 
@@ -103,7 +109,13 @@ My interests include software engineering, application development, systems arch
 
 Nearing completion.
 
-Additional studies in React, TypeScript, Information Security, ISO 27002, Systems Architecture, REST APIs, OSINT, and Artificial Intelligence.
+Additional studies in:
+
+- React & TypeScript
+- Information Security & ISO 27002
+- Systems Architecture & REST APIs
+- Open-Source Intelligence (OSINT)
+- Artificial Intelligence
 
 ## ⚔ Ⅵ — Beyond the battlefield
 
@@ -121,7 +133,7 @@ Japanese culture · Anime · Dark aesthetics
 
 **Made of code, roses and dark melodies.**
 
-༺ ─────────── 🥀 ─────────── ༻
+༺ ───────────── 🥀 ───────────── ༻
 
 *Between logic, chaos and curiosity.*
 
@@ -137,8 +149,10 @@ Japanese culture · Anime · Dark aesthetics
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Midstacksec&style=flat-square&color=78563A&label=TRAVELERS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=Midstacksec&style=flat-square&color=59151E&label=TRAVELERS" alt="Profile views"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:100B0D,50:421C28,100:78563A" alt="Footer"/>
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:10070B,50:350D16,100:59151E" alt="Footer"/>
 
 </div>
