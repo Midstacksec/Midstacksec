@@ -1,25 +1,31 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:09070E,50:26112F,100:480F2D&text=Fernanda%20Duarte&fontSize=45&fontColor=EADCF8&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20Software%20Development&descAlignY=58&descSize=15&descColor=C7A4ED" alt="Fernanda Duarte" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:100B0D,50:421C28,100:78563A&text=Fernanda%20Duarte&fontSize=45&fontColor=E8D3B3&fontAlignY=38&desc=Computer%20Science%20%7C%20Software%20Development&descAlignY=60&descSize=15&descColor=D9BFA0" alt="Fernanda Duarte"/>
 
-### ✦ Between logic, chaos and curiosity. ✦
+### ⚔ Between logic, chaos and curiosity. ⚔
 
 <a href="https://www.linkedin.com/in/fernanda-amorim-duarte-8883903a7/">
-  <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="42" alt="LinkedIn"/>
+  <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="38" alt="LinkedIn"/>
 </a>
-&nbsp;&nbsp;
+&nbsp;
 <a href="https://github.com/Midstacksec">
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="42" alt="GitHub"/>
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="38" alt="GitHub"/>
 </a>
+
+<br/><br/>
+
+<img src="./knight.gif" width="85%" alt="A female knight resting among crimson roses"/>
 
 <br/>
 
-☾ ─────────────── ✦ ─────────────── ☽
+*Among the roses, even a warrior finds peace.*
+
+🥀 ─────────────── ⚔ ─────────────── 🥀
 
 </div>
 
-## ☾ 01. Behind the code
+## Ⅰ. The chronicles
 
 I'm an IT professional with over three years of experience in IT infrastructure, systems analysis, and business applications, with a Bachelor's degree in Computer Science nearing completion at UNISUL.
 
@@ -27,53 +33,55 @@ I also have practical experience in web and mobile development, working with Jav
 
 My interests include software engineering, application development, systems architecture, information security, and OSINT.
 
-```bash
-fernanda@midstacksec:~$ whoami
+## Ⅱ. Character profile
 
-  name       : Fernanda Duarte
-  location   : Florianópolis, Brazil
-  field      : Computer Science
-  focus      : Web & Mobile Development
-  background : IT Infrastructure & Systems
-  interests  : Software Engineering & Security
-  soundtrack : The Cure, Post-punk & Metal
-  books      : Gothic Literature & Horror
-  culture    : Anime & Japanese Culture
-  fuel       : Coffee
-  status     : Always learning
+```text
+╔═══════════ CHARACTER PROFILE ═══════════╗
 
-fernanda@midstacksec:~$ _
+  Name        : Fernanda Duarte
+  Class       : Software Developer
+  Origin      : Brazil
+  Guild       : Computer Science
+  Speciality  : Web & Mobile Development
+  Background  : IT Infrastructure
+  Alignment   : Chaotic Curious
+  Soundtrack  : The Cure & Metal
+  Literature  : Gothic & Horror
+  Companion   : Coffee
+  Quest       : Never stop learning
+
+╚════════════════════════════════════════╝
 ```
 
-## ☾ 02. Digital arsenal
+## Ⅲ. The arsenal
 
 <div align="center">
 
 **Languages & Development**
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,nodejs&theme=dark&perline=6" alt="Development technologies"/>
+<img src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,nodejs&theme=dark" alt="Development technologies"/>
 
-<br/>
+<br/><br/>
 
 **Web & Mobile**
 
-<img src="https://skillicons.dev/icons?i=html,css,tailwind&theme=dark&perline=6" alt="Web technologies"/>
+<img src="https://skillicons.dev/icons?i=html,css,tailwind&theme=dark" alt="Web technologies"/>
 
 `React Native` · `REST APIs` · `Responsive Design`
 
-<br/>
+<br/><br/>
 
-**Databases, Infrastructure & Tools**
+**Infrastructure & Tools**
 
-<img src="https://skillicons.dev/icons?i=postgres,linux,windows,docker,git,github,vercel,vscode&theme=dark&perline=8" alt="Infrastructure and tools"/>
+<img src="https://skillicons.dev/icons?i=postgres,linux,windows,docker,git,github,vercel,vscode&theme=dark" alt="Infrastructure and tools"/>
 
 `SQL` · `Networking` · `Information Security` · `OSINT`
 
 </div>
 
-## ☾ 03. Project archive
+## Ⅳ. Completed quests
 
-| Project | Description |
+| Quest | Description |
 | :--- | :--- |
 | [HexaShield SOC Dashboard](https://github.com/Midstacksec/HexaShield-SOC-Dashboard) | Security operations monitoring and visualization. |
 | [OSINT AI Investigator](https://github.com/Midstacksec/Osint-AI-Investigator) | Open-source intelligence and artificial intelligence. |
@@ -81,57 +89,42 @@ fernanda@midstacksec:~$ _
 | [Star Wars API Explorer](https://github.com/Midstacksec/ApiStarWarsExplorer) | Web application for exploring API data. |
 | [Personal Portfolio](https://github.com/Midstacksec/Portf-lio-Fernanda-Duarte) | Personal portfolio built with Next.js and TypeScript. |
 
-<div align="center">
+## Ⅴ. The academy
 
-[Explore all public repositories →](https://github.com/Midstacksec?tab=repositories)
+**Bachelor's degree in Computer Science — UNISUL**
 
-</div>
-
-## ☾ 04. Academic background
-
-**Bachelor's degree in Computer Science — UNISUL**  
 Nearing completion.
 
-Additional studies in:
+Additional studies in React, TypeScript, Information Security, ISO 27002, Systems Architecture, REST APIs, OSINT, and Artificial Intelligence.
 
-- React & TypeScript
-- Information Security & ISO 27002
-- Systems Architecture & REST APIs
-- Open-Source Intelligence (OSINT)
-- Artificial Intelligence
-
-## ☾ 05. Beyond the terminal
+## Ⅵ. Beyond the battlefield
 
 <div align="center">
 
-✦
+🥀
 
 *Not everything in life is written in code.*
 
-Gothic literature · Horror cinema · Tim Burton
+Gothic literature · Medieval fantasy · Horror cinema
 
-The Cure · Post-punk · Metal
+Tim Burton · The Cure · Post-punk · Metal
 
-Japanese culture · Anime · Geek culture
+Japanese culture · Anime · Dark aesthetics
 
-**Made of code, coffee and dark melodies.**
+**Made of code, roses and dark melodies.**
 
-☾ ─────────────── ✦ ─────────────── ☽
-
-</div>
-
-<div align="center">
-
-*Curiosity is my favorite kind of chaos.*
+🥀 ─────────────── ⚔ ─────────────── 🥀
 
 <a href="https://www.linkedin.com/in/fernanda-amorim-duarte-8883903a7/">
-  <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="42" alt="LinkedIn"/>
+  <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="38" alt="LinkedIn"/>
 </a>
+
+<br/>
 
 [Let's connect](https://www.linkedin.com/in/fernanda-amorim-duarte-8883903a7/)
 
-<img src="https://komarev.com/ghpvc/?username=Midstacksec&style=flat-square&color=480F2D&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=Midstacksec&style=flat-square&color=78563A&label=TRAVELERS" alt="Profile views"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:09070E,50:26112F,100:480F2D" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:100B0D,50:421C28,100:78563A" alt="Footer"/>
 
 </div>
